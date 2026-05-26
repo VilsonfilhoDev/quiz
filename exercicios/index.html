@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>F1-Filme-Quiz</title>
+    <link rel="icon" type="image/png" href="download.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <section class="Quizsection">
+        <h2>Quiz de conhecimento do filme F1</h2>
+        <form id="quiz-form">
+            <section id="question">
+                <h3>1- Qual ator interpreta o protagonista Sonny Hayes no filme "F1"?</h3>
+                <label><input type="radio" name="q1" value="A" onclick="disableOptions('q1'), playSound()">A) Tom
+                    Cruise</label>
+                <br>
+                <label><input type="radio" name="q1" value="B" onclick="disableOptions('q1'), playSound()">B) Brad
+                    Pitt</label>
+                <br>
+                <label><input type="radio" name="q1" value="C" onclick="disableOptions('q1'), playSound()">C) George
+                    Clooney</label>
+                <br>
+                <label><input type="radio" name="q1" value="D" onclick="disableOptions('q1'), playSound()">D) Keanu
+                    Reeves</label>
+            </section>
+
+            <section id="question">
+                <h3>2- Qual é o nome da equipe fictícia protagonizada no filme?</h3>
+                <label><input type="radio" name="q2" value="A" onclick="disableOptions('q2'), playSound()">A)
+                    APXGP</label>
+                <br>
+                <label><input type="radio" name="q2" value="B" onclick="disableOptions('q2'), playSound()">B) Speedline
+                    Racing</label>
+                <br>
+                <label><input type="radio" name="q2" value="C" onclick="disableOptions('q2'), playSound()">C) Precision
+                    F1</label>
+                <br>
+                <label><input type="radio" name="q2" value="D" onclick="disableOptions('q2'), playSound()">D) Apex
+                    Motor</label>
+            </section>
+
+            <section id="question">
+                <h3>3- Qual piloto real é um dos produtores do filme?</h3>
+                <label><input type="radio" name="q3" value="A" onclick="disableOptions('q3'), playSound()">A) Max
+                    Verstappen</label>
+                <br>
+                <label><input type="radio" name="q3" value="B" onclick="disableOptions('q3'), playSound()">B) Fernando
+                    Alonso</label>
+                <br>
+                <label><input type="radio" name="q3" value="C" onclick="disableOptions('q3'), playSound()">C) Lewis
+                    Hamilton</label>
+                <br>
+                <label><input type="radio" name="q3" value="D" onclick="disableOptions('q3'), playSound()">D) Charles
+                    Leclerc</label>
+            </section>
+
+            <section id="question">
+                <h3>4- Quem é o diretor do filme (mesmo diretor de Top Gun: Maverick)?</h3>
+                <label><input type="radio" name="q4" value="A" onclick="disableOptions('q4'), playSound()">A)
+                    Christopher
+                    Nolan</label>
+                <br>
+                <label><input type="radio" name="q4" value="B" onclick="disableOptions('q4'), playSound()">B) Joseph
+                    Kosinski</label>
+                <br>
+                <label><input type="radio" name="q4" value="C" onclick="disableOptions('q4'), playSound()">C) Steven
+                    Spielberg</label>
+                <br>
+                <label><input type="radio" name="q4" value="D" onclick="disableOptions('q4'), playSound()">D) James
+                    Mangold</label>
+            </section>
+
+            <section id="question">
+                <h3>5- Quem interpreta Joshua Eve, o jovem talento mentorado por Sonny Hayes?</h3>
+                <label><input type="radio" name="q5" value="A" onclick="disableOptions('q5'), playSound()">A) Damson
+                    Idris</label>
+                <br>
+                <label><input type="radio" name="q5" value="B" onclick="disableOptions('q5'), playSound()">B) John
+                    Boyega</label>
+                <br>
+                <label><input type="radio" name="q5" value="C" onclick="disableOptions('q5'), playSound()">C) Michael B.
+                    Jordan</label>
+                <br>
+                <label><input type="radio" name="q5" value="D" onclick="disableOptions('q5'), playSound()">D) Daniel
+                    Kaluuya</label>
+            </section>
+
+            <section id="question">
+                <h3>6- Onde foram gravadas as principais cenas de corrida?</h3>
+                <label><input type="radio" name="q6" value="A" onclick="disableOptions('q6'), playSound()">A) Totalmente
+                    em
+                    CGI</label>
+                <br>
+                <label><input type="radio" name="q6" value="B" onclick="disableOptions('q6'), playSound()">B) Em
+                    aeroportos
+                    abandonados</label>
+                <br>
+                <label><input type="radio" name="q6" value="C" onclick="disableOptions('q6'), playSound()">C) Durante
+                    GPs reais da
+                    Fórmula 1</label>
+                <br>
+                <label><input type="radio" name="q6" value="D" onclick="disableOptions('q6'), playSound()">D) Em
+                    estúdios de
+                    Hollywood</label>
+            </section>
+
+            <section id="question">
+                <h3>7- Qual é a cor principal do carro da equipe APXGP?</h3>
+                <label><input type="radio" name="q7" value="A" onclick="disableOptions('q7'), playSound()">A)
+                    Vermelho</label>
+                <br>
+                <label><input type="radio" name="q7" value="B" onclick="disableOptions('q7'), playSound()">B) Preto e
+                    Dourado</label>
+                <br>
+                <label><input type="radio" name="q7" value="C" onclick="disableOptions('q7'), playSound()">C)
+                    Azul</label>
+                <br>
+                <label><input type="radio" name="q7" value="D" onclick="disableOptions('q7'), playSound()">D)
+                    Verde</label>
+            </section>
+
+            <section id="question">
+                <h3>8- Qual ator interpreta o dono da equipe APXGP?</h3>
+                <label><input type="radio" name="q8" value="A" onclick="disableOptions('q8'), playSound()">A) Javier
+                    Bardem</label>
+                <br>
+                <label><input type="radio" name="q8" value="B" onclick="disableOptions('q8'), playSound()">B) Robert De
+                    Niro</label>
+                <br>
+                <label><input type="radio" name="q8" value="C" onclick="disableOptions('q8'), playSound()">C) Al
+                    Pacino</label>
+                <br>
+                <label><input type="radio" name="q8" value="D" onclick="disableOptions('q8'), playSound()">D) Ben
+                    Affleck</label>
+            </section>
+
+            <section id="question">
+                <h3>9- Os carros do filme foram adaptados de qual categoria?</h3>
+                <label><input type="radio" name="q9" value="A" onclick="disableOptions('q9'), playSound()">A) Fórmula
+                    3</label>
+                <br>
+                <label><input type="radio" name="q9" value="B" onclick="disableOptions('q9'), playSound()">B)
+                    IndyCar</label>
+                <br>
+                <label><input type="radio" name="q9" value="C" onclick="disableOptions('q9'), playSound()">C) Fórmula
+                    2</label>
+                <br>
+                <label><input type="radio" name="q9" value="D" onclick="disableOptions('q9'), playSound()">D) Stock
+                    Car</label>
+            </section>
+
+            <section id="question">
+                <h3>10- Quem é o compositor da trilha sonora do filme?</h3>
+                <label><input type="radio" name="q10" value="A" onclick="disableOptions('q10'), playSound()">A) John
+                    Williams</label>
+                <br>
+                <label><input type="radio" name="q10" value="B" onclick="disableOptions('q10'), playSound()">B) Hans
+                    Zimmer</label>
+                <br>
+                <label><input type="radio" name="q10" value="C" onclick="disableOptions('q10'), playSound()">C) Ennio
+                    Morricone</label>
+                <br>
+                <label><input type="radio" name="q10" value="D" onclick="disableOptions('q10'), playSound()">D) Alan
+                    Silvestri</label>
+            </section>
+
+
+            <button type="submit">Enviar</button>
+            <button type="button" id="btn-limpar" onclick="resetarQuiz()" disabled>Limpar Quiz</button>
+        </form>
+
+        <audio id="venceuseom" src="som/som/venceu.mp3" preload="auto"></audio>
+        <audio id="selectionsom" src="som/som/seleciona.mp3" preload="auto"></audio>
+        <audio id="perdeusom" src="som/som/perdeu.mp3" preload="auto"></audio>
+
+        <section id="result"></section>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
